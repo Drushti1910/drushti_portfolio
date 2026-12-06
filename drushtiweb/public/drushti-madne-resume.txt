@@ -1,0 +1,39 @@
+DRUSHTI MADNE
+Frontend Developer | IT Support Enthusiast | Digital Marketing Executive
+
+PROFESSIONAL SUMMARY
+Computer Science and Engineering background with a passion for frontend development, IT support, UI/UX design, and digital marketing. Enjoys learning new technologies, solving problems, and creating user-friendly digital experiences.
+
+EDUCATION
+Bachelor of Engineering — Computer Science and Engineering
+College / University: [Add college name]
+Graduation year: [Add graduation year]
+
+SKILLS
+Frontend: HTML, CSS, JavaScript, React.js, Tailwind CSS
+Tools & Technologies: Git & GitHub, VS Code, Vercel, Node.js, MySQL, Power BI
+IT Support: Windows troubleshooting, basic networking, Active Directory, ServiceNow
+Digital Marketing: Social media marketing, email marketing, Klaviyo, lead generation
+
+EXPERIENCE
+UI/UX Design Internship
+[Add organization, dates, responsibilities, and project details]
+
+Social Media & Email Marketing
+[Add organization, dates, responsibilities, and campaign details]
+
+Frontend Development Projects
+[Add project details and links]
+
+PROJECTS
+Personal Resume Builder & Score Predictor
+Wardrobe Website
+CSE Department Committee Website
+Portfolio Website
+
+CONTACT
+Email: [Add professional email]
+LinkedIn: [Add LinkedIn profile URL]
+GitHub: [Add GitHub profile URL]
+
+Replace bracketed details and project links before sharing this resume.
