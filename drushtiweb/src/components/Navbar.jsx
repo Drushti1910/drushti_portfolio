@@ -1,14 +1,6 @@
 import { useState } from 'react'
 import { ArrowDownToLine, Menu, X } from 'lucide-react'
-
-const links = [
-  ['Home', 'home'],
-  ['About', 'about'],
-  ['Skills', 'skills'],
-  ['Projects', 'projects'],
-  ['Experience', 'experience'],
-  ['Contact', 'contact'],
-]
+import { NAV_LINKS } from '../constants/navigation'
 
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -35,7 +27,7 @@ export function Navbar() {
           id="primary-navigation"
         >
           <div className="nav-links">
-            {links.map(([label, id]) => (
+            {NAV_LINKS.map(([label, id]) => (
               <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>
                 {label}
               </a>

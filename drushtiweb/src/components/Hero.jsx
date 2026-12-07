@@ -3,25 +3,9 @@ import {
   ArrowDown,
   ArrowDownRight,
   ArrowUpRight,
-  Camera,
-  Code2,
-  ContactRound,
   MoveUpRight,
 } from 'lucide-react'
-
-const socialLinks = [
-  {
-    label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/drushti-madne-658843249/',
-    icon: ContactRound,
-  },
-  { label: 'GitHub', href: 'https://github.com/Drushti1910', icon: Code2 },
-  {
-    label: 'Instagram',
-    href: 'https://www.instagram.com/yourusername/',
-    icon: Camera,
-  },
-]
+import { SOCIAL_LINKS } from '../constants/social'
 
 export function Hero() {
   return (
@@ -60,7 +44,7 @@ export function Hero() {
           </div>
           <div className="hero-socials" aria-label="Social profiles">
             <span>FIND ME ON</span>
-            {socialLinks.map(({ label, href, icon: Icon }) => (
+            {SOCIAL_LINKS.map(({ label, href, icon: Icon }) => (
               <a
                 key={label}
                 href={href}

@@ -1,10 +1,5 @@
-import { ArrowUp, Camera, Code2, ContactRound } from 'lucide-react'
-
-const socials = [
-  ['LinkedIn', 'https://www.linkedin.com/in/drushti-madne-658843249/', ContactRound],
-  ['GitHub', 'https://github.com/Drushti1910', Code2],
-  ['Instagram', 'https://www.instagram.com/yourusername/', Camera],
-]
+import { ArrowUp } from 'lucide-react'
+import { SOCIAL_LINKS } from '../constants/social'
 
 export function Footer() {
   return (
@@ -13,7 +8,7 @@ export function Footer() {
         <a className="footer-brand" href="#home">Drushti<span>.</span></a>
         <p>Building digital experiences through technology &amp; creativity.</p>
         <div className="footer-socials">
-          {socials.map(([label, href, Icon]) => (
+          {SOCIAL_LINKS.map(({ label, href, icon: Icon }) => (
             <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={`${label} placeholder link`}>
               <Icon size={16} strokeWidth={1.7} />
             </a>
