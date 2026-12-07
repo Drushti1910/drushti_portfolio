@@ -12,10 +12,10 @@ import {
 const socialLinks = [
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/your-linkedin/',
+    href: 'https://www.linkedin.com/in/drushti-madne-658843249/',
     icon: ContactRound,
   },
-  { label: 'GitHub', href: 'https://github.com/yourusername', icon: Code2 },
+  { label: 'GitHub', href: 'https://github.com/Drushti1910', icon: Code2 },
   {
     label: 'Instagram',
     href: 'https://www.instagram.com/yourusername/',

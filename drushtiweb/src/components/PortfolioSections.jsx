@@ -1,4 +1,8 @@
 import { motion } from 'framer-motion'
+import resumeBuilderPreview from '../assets/IMG-20210125-WA0018.jpg'
+import prototypesPreview from '../assets/img 2.jpg'
+import committeePreview from '../assets/img 3.jpg'
+import portfolioPreview from '../assets/img 4.jpg'
 import {
   ArrowDownRight,
   ArrowRight,
@@ -158,33 +162,36 @@ const projects = [
   {
     number: '01',
     category: 'WEB APPLICATION',
-    title: 'Personal Resume Builder & Score Predictor',
-    description: 'A practical tool to create polished resumes and get a helpful score to guide the next revision.',
+    title: 'Resume Builder & Score Predictor',
+    description: 'Built and deployed a responsive resume and CV builder designed to help users showcase their skills, experience, and projects cleanly. Crafted a modern, mobile-friendly UI for optimized content presentation and hosted it on Vercel for instant live sharing.',
     technologies: ['React.js', 'JavaScript', 'CSS'],
     accent: 'project-violet',
     visual: 'resume-visual',
+    image: resumeBuilderPreview,
     github: 'https://github.com/yourusername/resume-builder',
-    demo: 'https://your-resume-builder-demo.vercel.app',
+    demo: 'https://build-dk.netlify.app/',
   },
   {
     number: '02',
     category: 'E-COMMERCE / FASHION',
-    title: 'Wardrobe Website',
-    description: 'A stylish digital storefront concept that makes exploring a wardrobe collection feel effortless.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
+    title: 'Prototypes of Websites⁠',
+    description: 'I created prototypes of different websites such as MangoesOrange, The Muse, Three Across, GenNext, Caliber Apparels, Francis Remedies, etc. using Figma. Also created flowcharts of the website using FigJam and there features list as well.',
+    technologies: ['Figma'],
     accent: 'project-blue',
     visual: 'wardrobe-visual',
+    image: prototypesPreview,
     github: 'https://github.com/yourusername/wardrobe-website',
-    demo: 'https://your-wardrobe-demo.vercel.app',
+    demo: 'https://www.figma.com/design/sQEc4llOWZRpMPhGYUwQMb/Prototypes-of-different-websites?node-id=0-1&p=f',
   },
   {
     number: '03',
     category: 'COMMUNITY / WEB',
     title: 'CSE Department Committee Website',
-    description: 'A central online space for a department community to share updates, events, and useful information.',
+    description: 'Developed the official, responsive web hub for ACSES to centralize event updates, news, galleries, and team directories. Designed to drive student engagement with an interactive UI and real-time announcements.',
     technologies: ['React.js', 'JavaScript', 'CSS'],
     accent: 'project-pink',
     visual: 'committee-visual',
+    image: committeePreview,
     github: 'https://github.com/yourusername/cse-committee',
     demo: 'https://acses.vercel.app/',
   },
@@ -196,6 +203,7 @@ const projects = [
     technologies: ['React.js', 'Tailwind CSS', 'Framer Motion'],
     accent: 'project-green',
     visual: 'portfolio-visual',
+    image: portfolioPreview,
     github: 'https://github.com/yourusername/portfolio',
     demo: 'https://your-portfolio-demo.vercel.app',
   },
@@ -209,7 +217,7 @@ export function Projects() {
           eyebrow="SELECTED PROJECTS"
           number="03 — PROJECTS"
           title={<>A few things I&apos;ve <span className="gradient-text">made.</span></>}
-          description="Projects that let me learn by doing and turn ideas into something real."
+          description="Projects and turn ideas into something real."
         />
         <div className="projects-grid">
           {projects.map((project) => (
@@ -236,15 +244,25 @@ export function Projects() {
                   </a>
                 </div>
                 <div className={`preview-art ${project.visual}`}>
-                  <div className="preview-window">
-                    <span className="preview-window-line" />
-                    <span className="preview-window-block" />
-                    <span className="preview-window-line short" />
-                    <span className="preview-window-button" />
-                  </div>
-                  <span className="preview-orbit" />
-                  <span className="preview-accent-shape" />
-                  <span className="preview-label">{project.category}</span>
+                  {project.image ? (
+                    <img
+                      className="preview-image"
+                      src={project.image}
+                      alt={`Preview artwork for ${project.title}`}
+                    />
+                  ) : (
+                    <>
+                      <div className="preview-window">
+                        <span className="preview-window-line" />
+                        <span className="preview-window-block" />
+                        <span className="preview-window-line short" />
+                        <span className="preview-window-button" />
+                      </div>
+                      <span className="preview-orbit" />
+                      <span className="preview-accent-shape" />
+                      <span className="preview-label">{project.category}</span>
+                    </>
+                  )}
                 </div>
                 <span className="project-index">{project.number}</span>
               </div>
@@ -290,22 +308,22 @@ export function Projects() {
 
 const experienceItems = [
   {
-    type: 'INTERNSHIP',
-    title: 'UI/UX Design Internship',
+    type: 'MangosOrange Pvt. Ltd.- Internship',
+    title: 'Software Development Intern',
     icon: PenTool,
-    description: 'Worked on user interface and experience design. Add your specific responsibilities, tools, and project details here.',
+    description: 'Designed and developed responsive websites by translating client requirements into Figma wireframes and functional web interfaces. Additionally, partnered with HR to assist in candidate screening and technical interviews.',
     tags: ['UI/UX', 'Design thinking', 'Prototyping'],
   },
   {
-    type: 'EXPERIENCE',
-    title: 'Social Media & Email Marketing',
+    type: 'Ascent Media Agency',
+    title: 'Executive',
     icon: BriefcaseBusiness,
     description: 'Built experience across social media and email marketing. Add campaign scope, platforms, and responsibilities here.',
     tags: ['Social media', 'Email marketing', 'Klaviyo'],
   },
   {
-    type: 'PROJECT EXPERIENCE',
-    title: 'Frontend Development Projects',
+    type: 'XDBS ',
+    title: 'Senior Executive',
     icon: Code2,
     description: 'Applied frontend skills to personal and academic projects, with a focus on approachable, user-friendly web experiences.',
     tags: ['React.js', 'Responsive design', 'Web development'],
@@ -355,17 +373,43 @@ export function Experience() {
               <span className="education-label">EDUCATION</span>
               <ArrowDownRight size={17} className="education-arrow" />
             </div>
-            <span className="education-degree">BACHELOR OF ENGINEERING</span>
-            <h3>Computer Science<br />&amp; Engineering</h3>
-            <div className="education-divider" />
-            <div className="education-detail">
-              <span>COLLEGE / UNIVERSITY</span>
-              <strong>[Add college name]</strong>
-            </div>
-            <div className="education-detail">
-              <span>GRADUATION YEAR</span>
-              <strong>[Add graduation year]</strong>
-            </div>
+            <span className="education-degree">ACADEMIC JOURNEY</span>
+            <h3>Education</h3>
+            <ol className="education-list">
+              <li className="education-entry">
+                <div className="education-entry-top">
+                  <span className="education-qualification">B.E.</span>
+                  <time dateTime="2025-06">06/2025</time>
+                </div>
+                <h4>Government College of Engineering Chandrapur</h4>
+                <div className="education-entry-meta">
+                  <span>Chandrapur</span>
+                  <strong>CGPA · 8.69</strong>
+                </div>
+              </li>
+              <li className="education-entry">
+                <div className="education-entry-top">
+                  <span className="education-qualification">HSC</span>
+                  <time dateTime="2020-03">03/2020</time>
+                </div>
+                <h4>St. Francis De&apos;Sales</h4>
+                <div className="education-entry-meta">
+                  <span>Nagpur</span>
+                  <strong>70.77%</strong>
+                </div>
+              </li>
+              <li className="education-entry">
+                <div className="education-entry-top">
+                  <span className="education-qualification">SSC</span>
+                  <time dateTime="2018-03">03/2018</time>
+                </div>
+                <h4>St. Joseph&apos;s Convent</h4>
+                <div className="education-entry-meta">
+                  <span>Nagpur</span>
+                  <strong>84.20%</strong>
+                </div>
+              </li>
+            </ol>
             <div className="education-foot">A FOUNDATION FOR WHAT&apos;S NEXT.</div>
           </motion.aside>
         </div>
@@ -407,8 +451,8 @@ export function Contact() {
             <div className="contact-aside-bottom">
               <span>ELSEWHERE ON THE WEB</span>
               <div>
-                <a href="https://www.linkedin.com/in/your-linkedin/" target="_blank" rel="noreferrer" aria-label="LinkedIn placeholder"><ArrowUpRight size={16} /></a>
-                <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" aria-label="GitHub placeholder"><Code2 size={16} /></a>
+                <a href="https://www.linkedin.com/in/drushti-madne-658843249/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><ArrowUpRight size={16} /></a>
+                <a href="https://github.com/Drushti1910" target="_blank" rel="noreferrer" aria-label="GitHub profile"><Code2 size={16} /></a>
               </div>
             </div>
           </div>

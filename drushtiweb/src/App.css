@@ -539,6 +539,10 @@
   @apply absolute inset-x-0 bottom-0 top-[39px] overflow-hidden;
 }
 
+.preview-image {
+  @apply block h-full w-full object-cover object-center;
+}
+
 .preview-window {
   @apply absolute left-1/2 top-[31px] z-[1] flex h-[151px] w-[48%] -translate-x-1/2 flex-col items-center rounded-t-[10px] border border-white/[0.18] bg-[#16151d]/80 px-5 pt-5 shadow-[0_15px_50px_rgba(0,0,0,.32)] transition-transform duration-500;
 }
@@ -702,27 +706,45 @@
 }
 
 .education-degree {
-  @apply mt-9 block text-[8px] text-violet-200/70;
+  @apply mt-7 block text-[8px] text-violet-200/70;
 }
 
 .education-card h3 {
-  @apply mb-6 mt-2 font-display text-[22px] font-medium leading-[1.35] tracking-[-0.05em] text-[#eeedf4];
+  @apply mb-5 mt-2 font-display text-[22px] font-medium leading-[1.35] tracking-[-0.05em] text-[#eeedf4];
 }
 
-.education-divider {
-  @apply mb-5 border-t border-white/[0.09];
+.education-list {
+  @apply m-0 list-none p-0;
 }
 
-.education-detail {
-  @apply mb-4 flex flex-col gap-1.5;
+.education-entry {
+  @apply border-t border-white/[0.09] py-4 first:border-t-0 first:pt-0 last:pb-0;
 }
 
-.education-detail span {
-  @apply text-[7px] text-[#74737e];
+.education-entry-top,
+.education-entry-meta {
+  @apply flex items-center justify-between gap-3;
 }
 
-.education-detail strong {
-  @apply text-[11px] font-medium text-[#c8c6d0];
+.education-entry-top {
+  @apply mb-2;
+}
+
+.education-qualification {
+  @apply text-[8px] font-semibold tracking-[0.1em] text-violet-200;
+}
+
+.education-entry time,
+.education-entry-meta span {
+  @apply text-[8px] text-[#85838f];
+}
+
+.education-entry h4 {
+  @apply mb-2 text-[12px] font-medium leading-[1.5] text-[#e2e0e9];
+}
+
+.education-entry-meta strong {
+  @apply text-[9px] font-medium text-[#c8c6d0];
 }
 
 .education-foot {

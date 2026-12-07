@@ -1,8 +1,8 @@
 import { ArrowUp, Camera, Code2, ContactRound } from 'lucide-react'
 
 const socials = [
-  ['LinkedIn', 'https://www.linkedin.com/in/your-linkedin/', ContactRound],
-  ['GitHub', 'https://github.com/yourusername', Code2],
+  ['LinkedIn', 'https://www.linkedin.com/in/drushti-madne-658843249/', ContactRound],
+  ['GitHub', 'https://github.com/Drushti1910', Code2],
   ['Instagram', 'https://www.instagram.com/yourusername/', Camera],
 ]
 
